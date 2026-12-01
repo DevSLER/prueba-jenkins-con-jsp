@@ -8,5 +8,6 @@
 <body>
     <p style="color: rgb(62, 8, 89); font-weight: bold; font-size: 30px; font-family: Arial, sans-serif; text-align: center;">Fecha y hora actual:</p>
     <p style="color: rgb(62, 8, 89); font-weight: bold; font-size: 30px; font-family: Arial, sans-serif; text-align: center;"><%= new java.util.Date() %></p>
+    <p style="color: rgb(62, 8, 89); font-weight: bold; font-size: 30px; font-family: Arial, sans-serif; text-align: center;">Antonio es un guapo pelado</p>
 </body>
 </html>
